@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Storm Island: Math Quest / L’île de la tempête — Grade 4 Ontario</title>
+  <meta name="description" content="Bilingual English & French Grade 4 Ontario Mathematics Adventure with 32 Quests, Drone Coding Lab, and Printable Companion."/>
+  <link rel="stylesheet" href="css/styles.css"/>
+</head>
+<body>
+  <!-- Top Command Header -->
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="brand">
+        <img src="assets/images/kestrel_drone_mascot.jpg" alt="Kestrel-9 Drone Mascot"/>
+        <div>
+          <div class="brand-title" id="brand-title">Storm Island: Math Quest / L’île de la tempête</div>
+          <div class="brand-sub" id="brand-sub">Ontario Grade 4 Bilingual Adventure • Browser-Local Only (Zero Login)</div>
+        </div>
+      </div>
+      <div class="topbar-controls">
+        <label class="nickname-pill" for="nickname-input">
+          <span id="lbl-explorer">Explorer:</span>
+          <input id="nickname-input" type="text" maxlength="28" value="Roman" aria-label="Explorer Nickname"/>
+        </label>
+        <div class="lang-switch" role="group" aria-label="Language Selector">
+          <button type="button" class="lang-btn" id="lang-en" data-lang="en">EN</button>
+          <button type="button" class="lang-btn is-active" id="lang-bi" data-lang="bi">EN + FR</button>
+          <button type="button" class="lang-btn" id="lang-fr" data-lang="fr">FR</button>
+        </div>
+        <button type="button" class="tutorial-top-btn" id="btn-play-tutorial">🎓 Play Tutorial / Tutoriel</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Navigation Tabs -->
+  <nav class="nav-bar" aria-label="Primary Views">
+    <div class="nav-inner">
+      <button type="button" class="nav-tab is-active" id="tab-map" data-view="map">🗺️ Island Map / Carte</button>
+      <button type="button" class="nav-tab" id="tab-quest" data-view="quest">🎯 Active Quest / Quête</button>
+      <button type="button" class="nav-tab" id="tab-drone" data-view="drone">🚁 Drone Lab / Labo Drone</button>
+      <button type="button" class="nav-tab" id="tab-badges" data-view="badges">🏅 Badges (<span id="nav-badge-count">0</span>/38)</button>
+      <button type="button" class="nav-tab" id="tab-curriculum" data-view="curriculum">📚 Curriculum & Downloads</button>
+    </div>
+  </nav>
+
+  <!-- Live Read-Aloud Teleprompter Bar (Only appears when user clicks Read EN or Lire FR) -->
+  <div class="tts-caption-bar" id="tts-caption-bar" aria-live="polite">
+    <div class="tts-caption-inner">
+      <span class="tts-badge" id="tts-caption-lang">EN-CA 🔊</span>
+      <span id="tts-caption-text" style="flex:1;"></span>
+      <button type="button" class="tts-stop-btn" id="btn-tts-stop">⏹ Stop / Arrêter</button>
+    </div>
+  </div>
+
+  <!-- Main Workspace -->
+  <main class="main-wrap">
+    <section id="view-map"></section>
+    <section id="view-tutorial" hidden></section>
+    <section id="view-quest" hidden></section>
+    <section id="view-drone" hidden></section>
+    <section id="view-badges" hidden></section>
+    <section id="view-curriculum" hidden></section>
+  </main>
+
+  <script src="data/missions-data.js"></script>
+  <script src="js/tts.js"></script>
+  <script src="js/drone-lab.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
